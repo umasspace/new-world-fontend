@@ -53,21 +53,21 @@ const translations = {
     hero: {
       badge: "Version 2.0 — Now Available",
       title1: "Welcome to",
-      title2: "NEWWORLD V2",
+      title2: "NEWWORLDCHAT",
       subtitle: "A new-generation digital ecosystem combining communication, wallet, smart operations, community, growth, and opportunities — all in one platform.",
-      description: "NEWWORLD V2 is designed to deliver a modern, seamless, and powerful experience. Manage your operations, connect with your community, grow your activities, and access a fully integrated ecosystem from a single place.",
+      description: "NEWWORLDCHAT is designed to deliver a modern, seamless, and powerful experience. Manage your operations, connect with your community, grow your activities, and access a fully integrated ecosystem from a single place.",
       cta1: "Get Started",
       cta2: "Explore the Ecosystem",
     },
     vision: {
       title: "More than a platform — a vision",
-      p1: "NEWWORLD V2 is not just an application.",
+      p1: "NEWWORLDCHAT is not just an application.",
       p2: "It is an ecosystem built to connect people, simplify digital operations, empower communities, and unlock new growth opportunities.",
       p3: "Our mission is clear: to create a unified platform where communication, innovation, and opportunity meet.",
     },
     features: {
       title: "Everything you need, in one place",
-      subtitle: "Discover the powerful features that make NEWWORLD V2 your complete digital ecosystem.",
+      subtitle: "Discover the powerful features that make NEWWORLDCHAT your complete digital ecosystem.",
       items: [
         { icon: Wallet, title: "Integrated Wallet", description: "Manage your balance, track your activity, and perform transactions easily within a secure wallet." },
         { icon: ArrowRightLeft, title: "Internal Transfers", description: "Send and receive funds instantly between users inside the ecosystem." },
@@ -75,14 +75,14 @@ const translations = {
         { icon: Users, title: "Groups & Communities", description: "Build teams, organize training sessions, and grow structured communities." },
         { icon: Zap, title: "Mining & Boosters", description: "Access built-in growth tools to increase engagement and activity within the platform." },
         { icon: TrendingUp, title: "Staking", description: "Explore new participation models and value-generation opportunities." },
-        { icon: Globe, title: "Ecosystem Hub", description: "Access all NEWWORLD services and features from a centralized hub." },
+        { icon: Globe, title: "Ecosystem Hub", description: "Access all NEWWORLDCHAT services and features from a centralized hub." },
         { icon: Shield, title: "Security & Control", description: "A system designed for reliability, traceability, and full operational control." },
       ]
     },
     why: {
-      title: "Why choose NEWWORLD V2?",
+      title: "Why choose NEWWORLDCHAT?",
       subtitle: "Because the future belongs to platforms that unify multiple needs into one seamless experience.",
-      intro: "With NEWWORLD V2, you get:",
+      intro: "With NEWWORLDCHAT, you get:",
       items: [
         "A modern and scalable platform",
         "A simple and intuitive user interface",
@@ -94,7 +94,7 @@ const translations = {
     },
     ecosystem: {
       title: "A fully connected ecosystem",
-      subtitle: "NEWWORLD V2 connects key elements into one unified experience:",
+      subtitle: "NEWWORLDCHAT connects key elements into one unified experience:",
       footer: "Everything is designed to create a consistent, connected, and growth-oriented ecosystem.",
       items: [
         { icon: Users, label: "Users" },
@@ -107,9 +107,9 @@ const translations = {
     },
     security: {
       title: "Security, reliability, and control",
-      subtitle: "Trust is at the core of NEWWORLD V2.",
+      subtitle: "Trust is at the core of NEWWORLDCHAT.",
       description: "Our system is built on a structured architecture that ensures:",
-      footer: "NEWWORLD V2 places security at the center of the user experience.",
+      footer: "NEWWORLDCHAT places security at the center of the user experience.",
       items: [
         { icon: Lock, label: "User account protection" },
         { icon: Eye, label: "Transaction tracking" },
@@ -120,7 +120,7 @@ const translations = {
     },
     community: {
       title: "More than a platform — a community",
-      subtitle: "NEWWORLD V2 empowers the creation of active, dynamic, and well-structured communities.",
+      subtitle: "NEWWORLDCHAT empowers the creation of active, dynamic, and well-structured communities.",
       description: "Whether you are a user, leader, business builder, partner, or part of a local team, the platform enables collaboration, communication, and growth in a unified environment.",
       roles: [
         { icon: Users, label: "Users" },
@@ -132,25 +132,25 @@ const translations = {
     },
     cta: {
       title: "Ready to join the next generation?",
-      subtitle: "Step into a smarter, more connected, and more powerful digital environment. Join NEWWORLD V2 today and discover a new way to interact, operate, and grow.",
+      subtitle: "Step into a smarter, more connected, and more powerful digital environment. Join NEWWORLDCHAT today and discover a new way to interact, operate, and grow.",
       btn1: "Join Now",
       btn2: "Download the App",
     },
     faq: {
       title: "Frequently Asked Questions",
       items: [
-        { question: "What is NEWWORLD V2?", answer: "NEWWORLD V2 is an integrated digital platform that combines communication, wallet, internal operations, community features, and growth tools in one ecosystem." },
+        { question: "What is NEWWORLDCHAT?", answer: "NEWWORLDCHAT is an integrated digital platform that combines communication, wallet, internal operations, community features, and growth tools in one ecosystem." },
         { question: "Who is the platform for?", answer: "It is designed for users, leaders, teams, partners, and communities looking to operate within a structured digital environment." },
-        { question: "Is NEWWORLD V2 available on mobile?", answer: "Yes. The platform is accessible via web and mobile applications." },
+        { question: "Is NEWWORLDCHAT available on mobile?", answer: "Yes. The platform is accessible via web and mobile applications." },
         { question: "Is the platform secure?", answer: "Yes. Security, traceability, and operational control are core components of the system." },
-        { question: "Why should I join NEWWORLD V2?", answer: "Because it offers a centralized, modern, and scalable environment to communicate, manage operations, and grow your activities." },
+        { question: "Why should I join NEWWORLDCHAT?", answer: "Because it offers a centralized, modern, and scalable environment to communicate, manage operations, and grow your activities." },
       ]
     },
     footer: {
       tagline: "Building a smart, connected, and future-driven digital ecosystem.",
       quickLinks: "Quick Links",
       connect: "Connect",
-      copyright: `© ${new Date().getFullYear()} NEWWORLD V2 — Building a smart, connected, and future-driven digital ecosystem.`,
+      copyright: `© ${new Date().getFullYear()} NEWWORLDCHAT — Building a smart, connected, and future-driven digital ecosystem.`,
     }
   },
   FR: {
@@ -168,21 +168,21 @@ const translations = {
     hero: {
       badge: "Version 2.0 — Disponible Maintenant",
       title1: "Bienvenue sur",
-      title2: "NEWWORLD V2",
+      title2: "NEWWORLDCHAT",
       subtitle: "Un écosystème numérique nouvelle génération combinant communication, portefeuille, opérations intelligentes, communauté, croissance et opportunités — tout en une seule plateforme.",
-      description: "NEWWORLD V2 est conçu pour offrir une expérience moderne, fluide et puissante. Gérez vos opérations, connectez-vous à votre communauté, développez vos activités et accédez à un écosystème entièrement intégré depuis un seul endroit.",
+      description: "NEWWORLDCHAT est conçu pour offrir une expérience moderne, fluide et puissante. Gérez vos opérations, connectez-vous à votre communauté, développez vos activités et accédez à un écosystème entièrement intégré depuis un seul endroit.",
       cta1: "Commencer",
       cta2: "Explorer l'Écosystème",
     },
     vision: {
       title: "Plus qu'une plateforme — une vision",
-      p1: "NEWWORLD V2 n'est pas qu'une simple application.",
+      p1: "NEWWORLDCHAT n'est pas qu'une simple application.",
       p2: "C'est un écosystème conçu pour connecter les personnes, simplifier les opérations numériques, autonomiser les communautés et débloquer de nouvelles opportunités de croissance.",
       p3: "Notre mission est claire : créer une plateforme unifiée où communication, innovation et opportunité se rejoignent.",
     },
     features: {
       title: "Tout ce dont vous avez besoin, en un seul endroit",
-      subtitle: "Découvrez les fonctionnalités puissantes qui font de NEWWORLD V2 votre écosystème numérique complet.",
+      subtitle: "Découvrez les fonctionnalités puissantes qui font de NEWWORLDCHAT votre écosystème numérique complet.",
       items: [
         { icon: Wallet, title: "Portefeuille Intégré", description: "Gérez votre solde, suivez votre activité et effectuez des transactions facilement dans un portefeuille sécurisé." },
         { icon: ArrowRightLeft, title: "Transferts Internes", description: "Envoyez et recevez des fonds instantanément entre utilisateurs au sein de l'écosystème." },
@@ -190,14 +190,14 @@ const translations = {
         { icon: Users, title: "Groupes & Communautés", description: "Créez des équipes, organisez des formations et développez des communautés structurées." },
         { icon: Zap, title: "Minage & Boosters", description: "Accédez à des outils de croissance intégrés pour augmenter l'engagement et l'activité sur la plateforme." },
         { icon: TrendingUp, title: "Staking", description: "Explorez de nouveaux modèles de participation et des opportunités de génération de valeur." },
-        { icon: Globe, title: "Hub de l'Écosystème", description: "Accédez à tous les services et fonctionnalités NEWWORLD depuis un hub centralisé." },
+        { icon: Globe, title: "Hub de l'Écosystème", description: "Accédez à tous les services et fonctionnalités NEWWORLDCHAT depuis un hub centralisé." },
         { icon: Shield, title: "Sécurité & Contrôle", description: "Un système conçu pour la fiabilité, la traçabilité et le contrôle opérationnel complet." },
       ]
     },
     why: {
-      title: "Pourquoi choisir NEWWORLD V2 ?",
+      title: "Pourquoi choisir NEWWORLDCHAT ?",
       subtitle: "Parce que l'avenir appartient aux plateformes qui unifient plusieurs besoins en une seule expérience fluide.",
-      intro: "Avec NEWWORLD V2, vous bénéficiez de :",
+      intro: "Avec NEWWORLDCHAT, vous bénéficiez de :",
       items: [
         "Une plateforme moderne et évolutive",
         "Une interface utilisateur simple et intuitive",
@@ -209,7 +209,7 @@ const translations = {
     },
     ecosystem: {
       title: "Un écosystème entièrement connecté",
-      subtitle: "NEWWORLD V2 relie les éléments clés en une expérience unifiée :",
+      subtitle: "NEWWORLDCHAT relie les éléments clés en une expérience unifiée :",
       footer: "Tout est conçu pour créer un écosystème cohérent, connecté et orienté vers la croissance.",
       items: [
         { icon: Users, label: "Utilisateurs" },
@@ -222,9 +222,9 @@ const translations = {
     },
     security: {
       title: "Sécurité, fiabilité et contrôle",
-      subtitle: "La confiance est au cœur de NEWWORLD V2.",
+      subtitle: "La confiance est au cœur de NEWWORLDCHAT.",
       description: "Notre système est basé sur une architecture structurée qui garantit :",
-      footer: "NEWWORLD V2 place la sécurité au centre de l'expérience utilisateur.",
+      footer: "NEWWORLDCHAT place la sécurité au centre de l'expérience utilisateur.",
       items: [
         { icon: Lock, label: "Protection du compte utilisateur" },
         { icon: Eye, label: "Suivi des transactions" },
@@ -235,7 +235,7 @@ const translations = {
     },
     community: {
       title: "Plus qu'une plateforme — une communauté",
-      subtitle: "NEWWORLD V2 favorise la création de communautés actives, dynamiques et bien structurées.",
+      subtitle: "NEWWORLDCHAT favorise la création de communautés actives, dynamiques et bien structurées.",
       description: "Que vous soyez utilisateur, leader, bâtisseur d'entreprise, partenaire ou membre d'une équipe locale, la plateforme facilite la collaboration, la communication et la croissance dans un environnement unifié.",
       roles: [
         { icon: Users, label: "Utilisateurs" },
@@ -247,25 +247,25 @@ const translations = {
     },
     cta: {
       title: "Prêt à rejoindre la prochaine génération ?",
-      subtitle: "Entrez dans un environnement numérique plus intelligent, plus connecté et plus puissant. Rejoignez NEWWORLD V2 aujourd'hui et découvrez une nouvelle façon d'interagir, d'opérer et de grandir.",
+      subtitle: "Entrez dans un environnement numérique plus intelligent, plus connecté et plus puissant. Rejoignez NEWWORLDCHAT aujourd'hui et découvrez une nouvelle façon d'interagir, d'opérer et de grandir.",
       btn1: "Rejoindre Maintenant",
       btn2: "Télécharger l'Application",
     },
     faq: {
       title: "Questions Fréquemment Posées",
       items: [
-        { question: "Qu'est-ce que NEWWORLD V2 ?", answer: "NEWWORLD V2 est une plateforme numérique intégrée qui combine communication, portefeuille, opérations internes, fonctionnalités communautaires et outils de croissance dans un seul écosystème." },
+        { question: "Qu'est-ce que NEWWORLDCHAT ?", answer: "NEWWORLDCHAT est une plateforme numérique intégrée qui combine communication, portefeuille, opérations internes, fonctionnalités communautaires et outils de croissance dans un seul écosystème." },
         { question: "À qui s'adresse la plateforme ?", answer: "Elle est conçue pour les utilisateurs, les leaders, les équipes, les partenaires et les communautés souhaitant opérer dans un environnement numérique structuré." },
-        { question: "NEWWORLD V2 est-il disponible sur mobile ?", answer: "Oui. La plateforme est accessible via des applications web et mobile." },
+        { question: "NEWWORLDCHAT est-il disponible sur mobile ?", answer: "Oui. La plateforme est accessible via des applications web et mobile." },
         { question: "La plateforme est-elle sécurisée ?", answer: "Oui. La sécurité, la traçabilité et le contrôle opérationnel sont des composantes essentielles du système." },
-        { question: "Pourquoi devrais-je rejoindre NEWWORLD V2 ?", answer: "Parce qu'il offre un environnement centralisé, moderne et évolutif pour communiquer, gérer les opérations et développer vos activités." },
+        { question: "Pourquoi devrais-je rejoindre NEWWORLDCHAT ?", answer: "Parce qu'il offre un environnement centralisé, moderne et évolutif pour communiquer, gérer les opérations et développer vos activités." },
       ]
     },
     footer: {
       tagline: "Construire un écosystème numérique intelligent, connecté et tourné vers l'avenir.",
       quickLinks: "Liens Rapides",
       connect: "Se Connecter",
-      copyright: `© ${new Date().getFullYear()} NEWWORLD V2 — Construire un écosystème numérique intelligent, connecté et tourné vers l'avenir.`,
+      copyright: `© ${new Date().getFullYear()} NEWWORLDCHAT — Construire un écosystème numérique intelligent, connecté et tourné vers l'avenir.`,
     }
   }
 }
@@ -298,10 +298,10 @@ export default function Home() {
           <div className="container mx-auto px-4">
             <div className="flex items-center justify-between h-32 md:h-36">
               <Link href="#" className="flex items-center gap-2">
-                <div className="relative w-28 h-28 md:w-32 md:h-32">
+                <div className="relative w-56 h-56 md:w-64 md:h-64">
                   <Image
                     src="/images/logo.png"
-                    alt="NEWWORLD V2 Logo"
+                    alt="NEWWORLDCHAT Logo"
                     fill
                     className="object-contain"
                   />
@@ -438,7 +438,7 @@ export default function Home() {
             <div className="relative aspect-video lg:aspect-square rounded-2xl overflow-hidden shadow-2xl">
               <Image
                 src="/images/hero.png"
-                alt="NEWWORLD V2 Digital Ecosystem"
+                alt="NEWWORLDCHAT Digital Ecosystem"
                 fill
                 className="object-cover"
                 priority
@@ -517,7 +517,7 @@ export default function Home() {
             <div className="relative aspect-square rounded-2xl overflow-hidden shadow-xl">
               <Image
                 src="/images/wallet.png"
-                alt="NEWWORLD V2 Features"
+                alt="NEWWORLDCHAT Features"
                 fill
                 className="object-cover"
               />
@@ -560,7 +560,7 @@ export default function Home() {
             <div className="order-2 lg:order-1 relative aspect-square rounded-2xl overflow-hidden shadow-xl">
               <Image
                 src="/images/security.png"
-                alt="NEWWORLD V2 Security"
+                alt="NEWWORLDCHAT Security"
                 fill
                 className="object-cover"
               />
@@ -617,7 +617,7 @@ export default function Home() {
             <div className="relative aspect-square rounded-2xl overflow-hidden shadow-xl">
               <Image
                 src="/images/community.png"
-                alt="NEWWORLD V2 Community"
+                alt="NEWWORLDCHAT Community"
                 fill
                 className="object-cover"
               />
@@ -682,7 +682,7 @@ export default function Home() {
                 <div className="relative w-28 h-28">
                   <Image
                     src="/images/logo.png"
-                    alt="NEWWORLD V2 Logo"
+                    alt="NEWWORLDCHAT Logo"
                     fill
                     className="object-contain"
                   />

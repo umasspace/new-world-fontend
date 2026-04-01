@@ -3,21 +3,21 @@ import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: "NEWWORLD V2 - The Future of Digital Ecosystems",
+  title: "NEWWORLDCHATCHAT - The Future of Digital Ecosystems",
   description: "A new-generation digital ecosystem combining communication, wallet, smart operations, community, growth, and opportunities — all in one platform.",
-  keywords: ["NEWWORLD", "Digital Ecosystem", "Wallet", "Community", "Communication", "Platform", "Growth"],
-  authors: [{ name: "NEWWORLD Team" }],
+  keywords: ["NEWWORLDCHAT", "Digital Ecosystem", "Wallet", "Community", "Communication", "Platform", "Growth"],
+  authors: [{ name: "NEWWORLDCHAT Team" }],
   icons: {
     icon: "/images/logo.png",
   },
   openGraph: {
-    title: "NEWWORLD V2 - The Future of Digital Ecosystems",
+    title: "NEWWORLDCHATCHAT - The Future of Digital Ecosystems",
     description: "A new-generation digital ecosystem combining communication, wallet, smart operations, community, growth, and opportunities — all in one platform.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "NEWWORLD V2 - The Future of Digital Ecosystems",
+    title: "NEWWORLDCHATCHAT - The Future of Digital Ecosystems",
     description: "A new-generation digital ecosystem combining communication, wallet, smart operations, community, growth, and opportunities — all in one platform.",
   },
 };
