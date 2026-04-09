@@ -274,10 +274,12 @@ export default function Home() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [langOpen, setLangOpen] = useState(false)
   const [selectedLang, setSelectedLang] = useState(languages[0])
+  const [mounted, setMounted] = useState(false)
   const langRef = useRef<HTMLDivElement>(null)
   const t = translations[selectedLang.code as keyof typeof translations]
 
   useEffect(() => {
+    setMounted(true)
     function handleClickOutside(e: MouseEvent) {
       if (langRef.current && !langRef.current.contains(e.target as Node)) {
         setLangOpen(false)
@@ -286,6 +288,25 @@ export default function Home() {
     document.addEventListener("mousedown", handleClickOutside)
     return () => document.removeEventListener("mousedown", handleClickOutside)
   }, [])
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible')
+          }
+        })
+      },
+      { threshold: 0.1, rootMargin: '0px 0px -50px 0px' }
+    )
+
+    document.querySelectorAll('.animate-on-scroll').forEach((el) => {
+      observer.observe(el)
+    })
+
+    return () => observer.disconnect()
+  }, [mounted])
 
   return (
     <div className="min-h-screen flex flex-col">
@@ -408,34 +429,34 @@ export default function Home() {
         {/* Hero Content */}
         <div className="container mx-auto px-4 relative pt-36 md:pt-44 min-h-screen flex items-center">
           <div className="grid lg:grid-cols-2 gap-12 items-center w-full">
-            <div className="flex flex-col gap-6">
-              <Badge variant="outline" className="w-fit border-[#1a4093]/50 text-[#1a4093]">
+            <div className="flex flex-col gap-6 animate-slide-up" style={{ animationDelay: '0.2s' }}>
+              <Badge variant="outline" className="w-fit border-[#1a4093]/50 text-[#1a4093] animate-fade-in" style={{ animationDelay: '0.4s' }}>
                 {t.hero.badge}
               </Badge>
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight animate-slide-up" style={{ animationDelay: '0.6s' }}>
                 {t.hero.title1}{" "}
-                <span className="text-[#1a4093]">
+                <span className="text-[#1a4093] gradient-text">
                   {t.hero.title2}
                 </span>
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
+              <p className="text-lg md:text-xl text-muted-foreground leading-relaxed animate-fade-in" style={{ animationDelay: '0.8s' }}>
                 {t.hero.subtitle}
               </p>
-              <p className="text-muted-foreground">
+              <p className="text-muted-foreground animate-fade-in" style={{ animationDelay: '1s' }}>
                 {t.hero.description}
               </p>
-              <div className="flex flex-col sm:flex-row gap-4 mt-4">
-                <Button size="lg" className="bg-[#1a4093] hover:bg-[#1a4093]/90 text-white text-lg px-8">
+              <div className="flex flex-col sm:flex-row gap-4 mt-4 animate-fade-in" style={{ animationDelay: '1.2s' }}>
+                <Button size="lg" className="bg-[#1a4093] hover:bg-[#1a4093]/90 text-white text-lg px-8 btn-animate">
                   {t.hero.cta1}
                   <ArrowRight className="ml-2 w-5 h-5" />
                 </Button>
-                <Button size="lg" variant="outline" className="text-lg px-8">
+                <Button size="lg" variant="outline" className="text-lg px-8 btn-animate">
                   {t.hero.cta2}
                   <ChevronRight className="ml-2 w-5 h-5" />
                 </Button>
               </div>
             </div>
-            <div className="relative aspect-video lg:aspect-square rounded-2xl overflow-hidden shadow-2xl">
+            <div className="relative aspect-video lg:aspect-square rounded-2xl overflow-hidden shadow-2xl animate-scale-in" style={{ animationDelay: '0.5s' }}>
               <Image
                 src="/images/hero.png"
                 alt="NEWWORLDCHAT Digital Ecosystem"
@@ -451,7 +472,7 @@ export default function Home() {
       {/* Vision Section */}
       <section className="py-16 md:py-24 bg-muted/30">
         <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
+          <div className="max-w-4xl mx-auto text-center animate-on-scroll slide-up">
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
               {t.vision.title}
             </h2>
@@ -467,7 +488,7 @@ export default function Home() {
       {/* Features Section */}
       <section id="features" className="py-16 md:py-24">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
+          <div className="text-center mb-12 animate-on-scroll slide-up">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               {t.features.title}
             </h2>
@@ -477,7 +498,7 @@ export default function Home() {
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {t.features.items.map((feature, index) => (
-              <Card key={index} className="group hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border/50">
+              <Card key={index} className="group hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border/50 card-hover animate-on-scroll slide-up" style={{ animationDelay: `${index * 100}ms` }}>
                 <CardContent className="pt-6">
                   <div className="w-12 h-12 rounded-xl bg-[#1a4093]/10 flex items-center justify-center mb-4 group-hover:bg-[#1a4093]/20 transition-colors">
                     <feature.icon className="w-6 h-6 text-[#1a4093]" />
@@ -495,7 +516,7 @@ export default function Home() {
       <section className="py-16 md:py-24 bg-muted/30">
         <div className="container mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
+            <div className="animate-on-scroll slide-left">
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
                 {t.why.title}
               </h2>
@@ -507,14 +528,14 @@ export default function Home() {
               </p>
               <ul className="space-y-4">
                 {t.why.items.map((item, index) => (
-                  <li key={index} className="flex items-center gap-3">
+                  <li key={index} className="flex items-center gap-3 animate-on-scroll slide-left" style={{ animationDelay: `${index * 100}ms` }}>
                     <CheckCircle className="w-5 h-5 text-[#1a4093] flex-shrink-0" />
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="relative aspect-square rounded-2xl overflow-hidden shadow-xl">
+            <div className="relative aspect-square rounded-2xl overflow-hidden shadow-xl animate-on-scroll slide-right">
               <Image
                 src="/images/wallet.png"
                 alt="NEWWORLDCHAT Features"
@@ -529,7 +550,7 @@ export default function Home() {
       {/* Ecosystem Section */}
       <section id="ecosystem" className="py-16 md:py-24">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
+          <div className="text-center mb-12 animate-on-scroll slide-up">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               {t.ecosystem.title}
             </h2>
@@ -539,7 +560,7 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-12">
             {t.ecosystem.items.map((element, index) => (
-              <Card key={index} className="text-center p-6 hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+              <Card key={index} className="text-center p-6 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 card-hover animate-on-scroll slide-up" style={{ animationDelay: `${index * 100}ms` }}>
                 <div className="w-12 h-12 rounded-full bg-[#1a4093]/10 flex items-center justify-center mx-auto mb-3">
                   <element.icon className="w-6 h-6 text-[#1a4093]" />
                 </div>
@@ -547,7 +568,7 @@ export default function Home() {
               </Card>
             ))}
           </div>
-          <p className="text-center text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-center text-lg text-muted-foreground max-w-2xl mx-auto animate-on-scroll slide-up">
             {t.ecosystem.footer}
           </p>
         </div>
@@ -557,7 +578,7 @@ export default function Home() {
       <section id="security" className="py-16 md:py-24 bg-muted/30">
         <div className="container mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="order-2 lg:order-1 relative aspect-square rounded-2xl overflow-hidden shadow-xl">
+            <div className="order-2 lg:order-1 relative aspect-square rounded-2xl overflow-hidden shadow-xl animate-on-scroll slide-right">
               <Image
                 src="/images/security.png"
                 alt="NEWWORLDCHAT Security"
@@ -565,7 +586,7 @@ export default function Home() {
                 className="object-cover"
               />
             </div>
-            <div className="order-1 lg:order-2">
+            <div className="order-1 lg:order-2 animate-on-scroll slide-left">
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
                 {t.security.title}
               </h2>
@@ -577,7 +598,7 @@ export default function Home() {
               </p>
               <div className="grid sm:grid-cols-2 gap-4">
                 {t.security.items.map((feature, index) => (
-                  <div key={index} className="flex items-center gap-3 p-3 rounded-lg bg-background">
+                  <div key={index} className="flex items-center gap-3 p-3 rounded-lg bg-background animate-on-scroll slide-left" style={{ animationDelay: `${index * 100}ms` }}>
                     <feature.icon className="w-5 h-5 text-[#1a4093] flex-shrink-0" />
                     <span className="text-sm">{feature.label}</span>
                   </div>
@@ -595,7 +616,7 @@ export default function Home() {
       <section className="py-16 md:py-24">
         <div className="container mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
+            <div className="animate-on-scroll slide-left">
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
                 {t.community.title}
               </h2>
@@ -607,14 +628,14 @@ export default function Home() {
               </p>
               <div className="flex flex-wrap gap-3">
                 {t.community.roles.map((role, index) => (
-                  <Badge key={index} variant="secondary" className="py-2 px-4 text-sm">
+                  <Badge key={index} variant="secondary" className="py-2 px-4 text-sm animate-on-scroll slide-up" style={{ animationDelay: `${index * 100}ms` }}>
                     <role.icon className="w-4 h-4 mr-2" />
                     {role.label}
                   </Badge>
                 ))}
               </div>
             </div>
-            <div className="relative aspect-square rounded-2xl overflow-hidden shadow-xl">
+            <div className="relative aspect-square rounded-2xl overflow-hidden shadow-xl animate-on-scroll slide-right">
               <Image
                 src="/images/community.png"
                 alt="NEWWORLDCHAT Community"
@@ -628,7 +649,7 @@ export default function Home() {
 
       {/* Call To Action Section */}
       <section className="py-16 md:py-24 bg-[#1a4093] text-white">
-        <div className="container mx-auto px-4 text-center">
+        <div className="container mx-auto px-4 text-center animate-on-scroll slide-up">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">
             {t.cta.title}
           </h2>
@@ -636,11 +657,11 @@ export default function Home() {
             {t.cta.subtitle}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-white text-[#1a4093] hover:bg-white/95 font-bold text-base px-10 py-6 rounded-sm border-2 border-white shadow-lg">
+            <Button size="lg" className="bg-white text-[#1a4093] hover:bg-white/95 font-bold text-base px-10 py-6 rounded-sm border-2 border-white shadow-lg btn-animate">
               {t.cta.btn1}
               <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
-            <Button size="lg" className="bg-transparent text-white hover:bg-white hover:text-[#1a4093] font-bold text-base px-10 py-6 rounded-sm border-2 border-dashed border-white">
+            <Button size="lg" className="bg-transparent text-white hover:bg-white hover:text-[#1a4093] font-bold text-base px-10 py-6 rounded-sm border-2 border-dashed border-white btn-animate">
               <Smartphone className="mr-2 w-5 h-5" />
               {t.cta.btn2}
             </Button>
@@ -651,7 +672,7 @@ export default function Home() {
       {/* FAQ Section */}
       <section id="faq" className="py-16 md:py-24">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-12">
+          <div className="text-center mb-12 animate-on-scroll slide-up">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               {t.faq.title}
             </h2>
@@ -659,7 +680,7 @@ export default function Home() {
           <div className="max-w-3xl mx-auto">
             <Accordion type="single" collapsible className="w-full">
               {t.faq.items.map((faq, index) => (
-                <AccordionItem key={index} value={`item-${index}`}>
+                <AccordionItem key={index} value={`item-${index}`} className="animate-on-scroll slide-up" style={{ animationDelay: `${index * 100}ms` }}>
                   <AccordionTrigger className="text-left text-lg font-medium">
                     {faq.question}
                   </AccordionTrigger>
